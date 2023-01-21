@@ -23,7 +23,7 @@
 > - [Github](https://github.com/ask0111/Tesla)
 
 
-<p align="center"><b># Website Preview</b></p>
+<p align="center"><b> # Website Preview</b></p>
 
  @----- **Navbar Page**
 
